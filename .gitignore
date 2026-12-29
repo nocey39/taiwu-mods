@@ -1,0 +1,21 @@
+# .NET / C# / IDE build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# Packaging & temp artifacts
+*.zip
+*.7z
+dist/
+out/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
